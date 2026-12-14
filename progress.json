@@ -1,0 +1,566 @@
+{
+  "version": 1,
+  "username": "shaheeeer-dev",
+  "updatedAt": "2026-12-14T19:04:44.825Z",
+  "appUrl": "https://learnops.dev",
+  "lessons": [
+    {
+      "slug": "lesson-1-bash-basics",
+      "title": "Bash & Your First Script",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Distinguish a terminal, shell, Bash, and a shell script",
+        "Create a readable script with a shebang, comments, and commands",
+        "Explain Bash versus sh and how an interpreter is selected",
+        "Run scripts with bash and by executable path",
+        "Diagnose basic syntax, permissions, path, and line-ending problems",
+        "Observe success and failure through command exit status"
+      ]
+    },
+    {
+      "slug": "lesson-1-linux-basics",
+      "title": "Linux Basics & Filesystem",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "completed",
+      "prerequisites": [],
+      "completedAt": "2026-12-14T19:04:37.951Z",
+      "score": 100,
+      "elapsedMinutes": 7,
+      "tasks": [
+        "Navigate to /opt/linux-practice/etc and save pwd output to ~/workspace/config-location.txt",
+        "From /opt/linux-practice/etc, move up one directory and save pwd output to ~/workspace/parent-location.txt",
+        "List the visible entries in /opt/linux-practice/home/demo, one per line, and save them to ~/workspace/visible-list.txt",
+        "List all entries in /opt/linux-practice/home/demo including hidden entries but excluding . and .., one per line, and save them to ~/workspace/all-list.txt",
+        "Return to your home directory and save pwd output to ~/workspace/home-location.txt"
+      ],
+      "objectives": [
+        "Explain Linux distributions and distinguish a terminal from a shell",
+        "Look up command syntax and options with man, --help, and Bash help",
+        "Identify the purpose of common Linux directories",
+        "Navigate with pwd and cd using absolute and relative paths",
+        "Use ls options to display detailed listings and hidden entries"
+      ]
+    },
+    {
+      "slug": "lesson-4-linux-permissions",
+      "title": "Permissions & Ownership",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-3-reading-editing-finding"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Identify owner, group, and others and interpret rwx permissions",
+        "Explain the different effects of permissions on files and directories",
+        "Set exact permissions using numeric and symbolic chmod",
+        "Change file ownership and group assignment with chown and chgrp",
+        "Apply recursive changes while distinguishing files from directories",
+        "Use umask to control permissions on newly created files and directories"
+      ]
+    },
+    {
+      "slug": "lesson-6-users-groups",
+      "title": "Users, Groups & Sudo",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-5-advanced-permissions"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Read account records in /etc/passwd, /etc/shadow, and /etc/group",
+        "Create, modify, and delete users and groups while handling retained files deliberately",
+        "Distinguish primary and supplementary groups and update membership",
+        "Manage passwords, password locks, aging, and account expiration",
+        "Create system accounts with non-login shells",
+        "Compare su and sudo and configure restricted rules with visudo"
+      ]
+    },
+    {
+      "slug": "lesson-2-files-directories-links",
+      "title": "Files, Directories & Links",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-1-linux-basics"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Create, copy, move, rename, and remove files and directories safely",
+        "Recognize common Linux file types using ls -l and file",
+        "Inspect access, modification, and metadata-change timestamps with stat",
+        "Explain how filenames, inodes, and hard-link counts relate",
+        "Create hard and symbolic links and explain their different behavior when a target is moved or deleted"
+      ]
+    },
+    {
+      "slug": "lesson-3-reading-editing-finding",
+      "title": "Reading, Editing & Finding Files",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-2-files-directories-links"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Read short files and browse long files with cat, less, head, and tail",
+        "Make and save simple text edits in Nano and Vim",
+        "Find current files with find and indexed paths with locate",
+        "Search file contents with basic grep options",
+        "Compare text files with diff and interpret its exit status",
+        "Save or append command output without overwriting source files"
+      ]
+    },
+    {
+      "slug": "lesson-5-advanced-permissions",
+      "title": "Advanced Permissions",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-4-linux-permissions"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Read and modify named user and group ACLs",
+        "Diagnose effective access using the ACL mask",
+        "Use default ACLs for newly created objects",
+        "Explain and manage setuid, setgid, and sticky bits",
+        "Inspect file attributes and change supported flags"
+      ]
+    },
+    {
+      "slug": "lesson-7-package-management",
+      "title": "Package Management",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-6-users-groups"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Distinguish APT and dpkg from DNF, YUM, and RPM",
+        "Explain repositories, indexes, signing keys, and dependency resolution",
+        "Inspect package information, installed files, and versions",
+        "Install and upgrade packages and distinguish removal from purging",
+        "Diagnose source, signature, dependency, and interrupted-installation problems"
+      ]
+    },
+    {
+      "slug": "lesson-8-processes-terminal-sessions",
+      "title": "Processes & Terminal Sessions",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-7-package-management"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Explain process hierarchy, PID, PPID, states, and zombies",
+        "Inspect processes with ps, top, pgrep, and pstree",
+        "Send targeted signals with kill and pkill",
+        "Control shell jobs with jobs, fg, bg, and terminal shortcuts",
+        "Set and change niceness with nice and renice",
+        "Use nohup and tmux to preserve work across terminal disconnects"
+      ]
+    },
+    {
+      "slug": "lesson-9-boot-process-systemd",
+      "title": "Boot Process & Systemd",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-8-processes-terminal-sessions"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Trace firmware, boot loader, kernel, initramfs, and system-manager responsibilities",
+        "Identify PID 1 and distinguish a booted system from a shell-based container",
+        "Explain systemd units, targets, ordering, and dependency relationships",
+        "Distinguish service runtime state from enablement and masking",
+        "Read, repair, and override service units with real systemd tools",
+        "Use service status, journal entries, and boot timing to investigate failures"
+      ]
+    },
+    {
+      "slug": "lesson-10-logs-log-rotation",
+      "title": "Logs & Log Rotation",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-9-boot-process-systemd"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Distinguish text logs, the systemd journal, and application logging destinations",
+        "Inspect current and compressed logs and follow files across rotation",
+        "Filter journal entries by unit, priority, boot, and time range",
+        "Explain persistent versus volatile journal storage and retention",
+        "Configure and test logrotate policies including compression, retention, and file permissions",
+        "Preserve useful evidence while troubleshooting missing logs and disk usage"
+      ]
+    },
+    {
+      "slug": "lesson-2-variables-quoting-expansion",
+      "title": "Variables, Quoting & Expansion",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-1-bash-basics"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Assign, inspect, replace, unset, and protect Bash variables",
+        "Distinguish shell variables from exported environment variables",
+        "Use single quotes, double quotes, and escaping deliberately",
+        "Preserve spaces, empty values, and literal wildcard characters",
+        "Choose defaults using unset-versus-empty parameter expansion",
+        "Capture command output and explain the main expansion stages"
+      ]
+    },
+    {
+      "slug": "lesson-3-input-output-arguments",
+      "title": "Input, Output & Script Arguments",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-2-variables-quoting-expansion"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Receive positional arguments and preserve empty and space-containing values",
+        "Distinguish argument count, invocation name, individual positions, and quoted argument lists",
+        "Forward arguments unchanged and consume a leading argument with shift",
+        "Read complete lines while preserving whitespace and backslashes",
+        "Separate standard input, standard output, standard error, and exit status",
+        "Use basic redirection to read files and capture results"
+      ]
+    },
+    {
+      "slug": "lesson-4-conditions-decisions",
+      "title": "Conditions & Decision Making",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-3-input-output-arguments"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Branch on command status using if, elif, and else",
+        "Distinguish test, bracket commands, and Bash conditional expressions",
+        "Compare strings and validated integers",
+        "Classify files and check access including symbolic links",
+        "Combine conditions with short-circuit logic and negation",
+        "Select actions with case and reject invalid inputs"
+      ]
+    },
+    {
+      "slug": "lesson-5-arithmetic-loops",
+      "title": "Arithmetic & Loops",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-4-conditions-decisions"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Use Bash integer arithmetic while distinguishing expression values from command exit status",
+        "Validate numeric input and bound calculations and iteration counts",
+        "Iterate over arguments without splitting or dropping values",
+        "Choose list for, arithmetic for, while, and until loops",
+        "Process blank and unterminated records and keep counters in the correct shell",
+        "Use break, continue, nested loops, and bounded retries deliberately"
+      ]
+    },
+    {
+      "slug": "lesson-6-functions-organization",
+      "title": "Functions & Script Organization",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-5-arithmetic-loops"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Define and invoke Bash functions with explicit argument contracts",
+        "Separate stdout data, stderr diagnostics, and return status",
+        "Use local variables and understand shared state and dynamic scope",
+        "Source reusable libraries without unintended execution or caller changes",
+        "Locate sibling dependencies independently of the working directory",
+        "Organize a source-safe main entry point and test functions independently"
+      ]
+    },
+    {
+      "slug": "lesson-7-strings-arrays-patterns",
+      "title": "Strings, Arrays & Pattern Matching",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-6-functions-organization"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Inspect, slice, and transform strings with parameter expansion",
+        "Distinguish shell patterns, filename expansion, and regular expressions",
+        "Preserve values and boundaries in indexed arrays",
+        "Use associative arrays while distinguishing missing and empty values",
+        "Read text records into arrays and handle sparse indices",
+        "Extract regex captures and preserve deterministic collection order"
+      ]
+    },
+    {
+      "slug": "lesson-8-pipes-redirection-data-flow",
+      "title": "Pipes, Redirection & Data Flow",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-7-strings-arrays-patterns"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Route stdin, stdout, and stderr with file descriptors and ordered redirections",
+        "Build streaming pipelines and interpret pipefail and PIPESTATUS",
+        "Keep loop state in the current shell while reading complete text records",
+        "Choose between command substitution, process substitution, and input redirection",
+        "Use literal here-documents and understand here-string newline behavior",
+        "Copy, append, and separate output with tee while preserving failure status"
+      ]
+    },
+    {
+      "slug": "lesson-9-finding-files-processing-text",
+      "title": "Finding Files & Processing Text",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-8-pipes-redirection-data-flow"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Find files with explicit type, name, depth, and symlink rules",
+        "Pass filenames safely using NUL separators and batched execution",
+        "Distinguish literal grep searches from regular expressions and handle no-match status",
+        "Select fields and count text without losing empty or unterminated records",
+        "Sort, deduplicate, and summarize records deterministically",
+        "Compare sets of lines while respecting sorted-input requirements"
+      ]
+    },
+    {
+      "slug": "lesson-10-sed-stream-editing",
+      "title": "sed & Stream Editing",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-9-finding-files-processing-text"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Explain the sed input cycle, pattern space, and default printing",
+        "Select and delete records with numeric and regex addresses and ranges",
+        "Use substitutions, flags, delimiters, captures, and back-references",
+        "Separate shell quoting from regex and replacement escaping",
+        "Preview file edits safely and organize multi-command sed programs",
+        "Use multiline pattern space and branching for stateful stream edits"
+      ]
+    },
+    {
+      "slug": "lesson-11-awk-text-reports",
+      "title": "awk & Text Reports",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-10-sed-stream-editing"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Use awk patterns and actions with BEGIN and END rules",
+        "Choose record and field separators and preserve original records when needed",
+        "Compare numeric fields and format calculated reports precisely",
+        "Aggregate with associative arrays while preserving explicit output order",
+        "Pass shell data safely and write reusable awk functions",
+        "Validate input before publishing results and combine multiple input files correctly"
+      ]
+    },
+    {
+      "slug": "lesson-12-command-line-tools",
+      "title": "Building Command-Line Tools",
+      "courseSlug": "Shell-Scripting",
+      "courseTitle": "Shell Scripting",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-11-awk-text-reports"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Design options, operands, defaults, help, and status contracts",
+        "Parse short options and handle missing arguments with getopts",
+        "Preserve spaced, empty, and dash-leading operands",
+        "Validate a complete invocation before producing results",
+        "Organize subcommands and required or repeated option policies",
+        "Support stdin and file inputs without evaluating user data"
+      ]
+    },
+    {
+      "slug": "lesson-11-disks-filesystems-mounting",
+      "title": "Disks, Filesystems & Mounting",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-10-logs-log-rotation"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Distinguish disks, partitions, filesystems, and mount points",
+        "Inspect block devices and filesystem identities with lsblk and blkid",
+        "Compare GPT and MBR and create a partition table on a disposable disk image",
+        "Create and identify Ext4 and XFS filesystems",
+        "Explain mount, umount, and common mount options",
+        "Prepare UUID-based fstab entries and troubleshoot mount failures"
+      ]
+    },
+    {
+      "slug": "lesson-12-storage-administration",
+      "title": "Storage Administration",
+      "courseSlug": "Linux-Fundamentals",
+      "courseTitle": "Linux Fundamentals",
+      "difficulty": "Beginner",
+      "status": "not_started",
+      "prerequisites": [
+        "lesson-11-disks-filesystems-mounting"
+      ],
+      "completedAt": null,
+      "score": null,
+      "elapsedMinutes": null,
+      "tasks": [],
+      "objectives": [
+        "Compare filesystem and directory disk usage with df and du",
+        "Diagnose inode exhaustion, quota limits, and deleted-open files",
+        "Explain LVM physical volumes, volume groups, and logical volumes",
+        "Plan LV growth and extend an offline filesystem without losing data",
+        "Prepare a swap image and explain activation constraints",
+        "Interpret quota limits, RAID redundancy, filesystem checks, and disk-health evidence"
+      ]
+    }
+  ],
+  "stats": {
+    "completed": 1,
+    "total": 24,
+    "averageScore": 100,
+    "validatedTasks": 5,
+    "elapsedMinutes": 7,
+    "completedCourses": 0
+  }
+}

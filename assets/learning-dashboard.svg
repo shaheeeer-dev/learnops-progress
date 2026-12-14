@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">shaheeeer-dev's LearnOps progress</title>
+<desc id="desc">1 of 24 lessons completed, 5 validated tasks, 4% of the current curriculum.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#131b36"/><stop offset="1" stop-color="#091321"/></linearGradient><linearGradient id="accent"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/></linearGradient></defs>
+<rect width="1000" height="390" rx="24" fill="url(#bg)"/>
+<circle cx="920" cy="40" r="155" fill="#8b5cf6" opacity=".08"/>
+<path d="M0 0H1000" stroke="url(#accent)" stroke-width="6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="48" fill="#a7f3d0" font-size="12" font-weight="700" letter-spacing="3">LEARNOPS / LEARNING IN PUBLIC</text>
+<text x="40" y="101" fill="#f8fafc" font-size="36" font-weight="700">Build skills. Ship proof.</text>
+<text x="40" y="136" fill="#b6c1d5" font-size="16">@shaheeeer-dev · Hands-on DevOps learning portfolio</text>
+<rect x="40" y="163" width="920" height="1" fill="#334155"/>
+<rect x="40" y="184" width="218" height="100" rx="12" fill="#1c2940"/>
+<text x="58" y="228" fill="#a7f3d0" font-size="32" font-weight="700">01</text>
+<text x="58" y="259" fill="#acb9cf" font-size="10" letter-spacing="1">LABS COMPLETED</text>
+<rect x="274" y="184" width="218" height="100" rx="12" fill="#1c2940"/>
+<text x="292" y="228" fill="#f8fafc" font-size="32" font-weight="700">05</text>
+<text x="292" y="259" fill="#acb9cf" font-size="10" letter-spacing="1">TASKS VALIDATED</text>
+<rect x="508" y="184" width="218" height="100" rx="12" fill="#1c2940"/>
+<text x="526" y="228" fill="#f8fafc" font-size="32" font-weight="700">100%</text>
+<text x="526" y="259" fill="#acb9cf" font-size="10" letter-spacing="1">AVERAGE LAB SCORE</text>
+<rect x="742" y="184" width="218" height="100" rx="12" fill="#1c2940"/>
+<text x="760" y="228" fill="#f8fafc" font-size="32" font-weight="700">00</text>
+<text x="760" y="259" fill="#acb9cf" font-size="10" letter-spacing="1">COURSES COMPLETED</text>
+<text x="40" y="319" fill="#dce4f2" font-size="13">1 / 24 lessons · current curriculum</text>
+<text x="960" y="319" fill="#a7f3d0" font-size="13" text-anchor="end">4% complete</text>
+<rect x="40" y="336" width="920" height="8" rx="4" fill="#334155"/>
+<rect x="40" y="336" width="36.8" height="8" rx="4" fill="url(#accent)"/>
+<text x="40" y="371" fill="#91a2bd" font-size="11">Updated 2026-12-14 · Generated from LearnOps lab results</text>
+</g></svg>
